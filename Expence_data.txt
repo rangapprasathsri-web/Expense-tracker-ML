@@ -1,0 +1,16 @@
+Date,Category,Description,Amount
+2026-04-01,Rent,April House Rent,800.00
+2026-04-03,Food,Grocery Store,65.50
+2026-04-05,Transport,Metro Pass,30.00
+2026-04-10,Fun,Streaming Subscription,15.00
+2026-04-15,Food,Lunch with Friends,25.00
+2026-04-20,Transport,Gas Station,45.00
+2026-04-25,Food,Online Delivery,18.00
+2026-05-01,Rent,May House Rent,800.00
+2026-05-02,Food,Farmer Market,42.00
+2026-05-05,Transport,Uber Ride,12.50
+2026-05-08,Fun,Video Game,59.99
+2026-05-12,Food,Coffee Shop,6.50
+2026-05-15,Transport,Gas Station,50.00
+2026-05-18,Food,Dinner Party,75.00
+2026-05-22,Fun,Concert Ticket,120.00
